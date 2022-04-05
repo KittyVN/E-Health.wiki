@@ -1,6 +1,8 @@
-[Gameing_Aspekte.docx](https://github.com/KittyVN/E-Health/files/8419164/Gameing_Aspekte.docx)
+Als Word: [Gameing_Aspekte.docx](https://github.com/KittyVN/E-Health/files/8419527/Gameing_Aspekte.docx)
+
 
 # Puls
+
 ### Maximaler Puls  
 Der maximale Puls sollte nicht überschritten werden. Grob 220-Alter, desto jünger, desto höher kann der Wert sein.  
 ### Ruhepuls/Resting Heart Rate rhr  
