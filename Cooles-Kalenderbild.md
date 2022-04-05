@@ -1,3 +1,3 @@
-![image](https://user-images.githubusercontent.com/43379461/160667062-a0ba5b19-bcac-4a81-b718-f6c09b851751.png)
+![image](https://user-images.githubusercontent.com/43379461/161783343-25eae2ea-2334-407e-a82d-41f9dbf2975e.png)
 
-xd
+Meetings: Di 15:00
