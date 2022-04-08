@@ -8,7 +8,7 @@
 |Name              |Matrikelnummer|Rollen                |
 |------------------|--------------|----------------------|
 |Tobias Schäffel   |11712234      |Sensor-Beauftragter   |
-|Daniel Schermann  |              |UX-Designer           |
+|Daniel Schermann  |11777772      |UX-Designer           |
 |Niklas Schuster   |              |Grafik-Beauftragter   |
 |Ruth Slavicky     |00271551      |Sensor-Beauftragte, Dokumenten-Beauftragte    |
 
