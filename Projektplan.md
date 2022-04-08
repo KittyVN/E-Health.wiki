@@ -9,7 +9,7 @@
 |------------------|--------------|----------------------|
 |Tobias Schäffel   |11712234      |Sensor-Beauftragter   |
 |Daniel Schermann  |11777772      |UX-Designer           |
-|Niklas Schuster   |              |Grafik-Beauftragter   |
+|Niklas Schuster   |11913637      |Grafik-Beauftragter   |
 |Ruth Slavicky     |00271551      |Sensor-Beauftragte, Dokumenten-Beauftragte    |
 
 # Rollen / Aufgaben
