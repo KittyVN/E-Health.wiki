@@ -62,7 +62,7 @@ Arbeitsparket:
 Als NutzerIn möchte ich, dass sie der dargestellte Teich an meine aktuelle (Durchschnitt aus den letzten 6 Stunden) Pulsfrequenz anpasst. Je höher die Puls-Fequenz (je gestresster der/die NutzerIn) ist, desdo gestresster werden die Tier und Pflanzen am Teich dargestellt. Die genauen Werte werden zu einem späteren Zeitpunkt festgelegt.
 
 
-5. Ausdauersport advanced - H
+5. Ausdauersportspiel- H
 
 Aufwand:
 
