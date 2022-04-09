@@ -70,7 +70,7 @@ Arbeitsparket:
 
 Ich kann als NutzerIn Ausdauerspiele spielen, wo ich für verschiedene Sportarten Animationen von Tieren für die jeweilige Aktivität sehe.
 
-6. Ausdauersport-Pulskontrolle - H
+6. Ausdauerspiel-Pulskontrolle - H
 
 Aufwand:
 
