@@ -80,7 +80,7 @@ Wenn ich als NutzerIn Ausdauerspiele spiele, bekomme ich vom Tier eine Feedback,
 
 ## Nice-To-Have Features
 
-7. Ausdauersport basic - H
+7. Ausdauersport achievments- H
 
 Aufwand:
 
