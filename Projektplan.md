@@ -69,7 +69,6 @@ Aufwand:
 Arbeitsparket:
 
 Ich kann als NutzerIn Ausdauerspiele spielen, wo ich für verschiedene Sportarten Animationen von Tieren für die jeweilige Aktivität sehe.
-Wenn ich als NutzerIn Ausdauersport betreibe, möchte ich eine Animation eines laufenden Tieres sehen können.
 
 6. Ausdauersport-Pulskontrolle - H
 
@@ -78,7 +77,6 @@ Aufwand:
 Arbeitsparket:
 
 Wenn ich als NutzerIn Ausdauerspiele spiele, bekomme ich vom Tier eine Feedback, ob ich im idealen Puls bereich liege.
-Wenn ich als NutzerIn Ausdauersport betreibe, möchte ich ein Feedback bekommen, ob ich im indealen Puls-Frequenz-Bereich liege.
 
 ## Nice-To-Have Features
 
