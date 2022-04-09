@@ -19,7 +19,7 @@
 * Grafik-Beauftragter
 * Dokumenten-Beauftragte
 
-# Methotik / Projektmanagment
+# Methodik / Projektmanagment
 TODO: Kurze Beschreibung
 ## Meilensteine
 Liste mit Meilensteine und Arbeitspakkkkete, wleche bis dahin erledigt sind.
