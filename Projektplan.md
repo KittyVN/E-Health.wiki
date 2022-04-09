@@ -61,31 +61,34 @@ Arbeitsparket:
 
 Als NutzerIn möchte ich, dass sie der dargestellte Teich an meine aktuelle (Durchschnitt aus den letzten 6 Stunden) Pulsfrequenz anpasst. Je höher die Puls-Fequenz (je gestresster der/die NutzerIn) ist, desdo gestresster werden die Tier und Pflanzen am Teich dargestellt. Die genauen Werte werden zu einem späteren Zeitpunkt festgelegt.
 
-5. Ausdauersport basic - H
+
+5. Ausdauersport advanced - H
+
+Aufwand:
+
+Arbeitsparket:
+
+Ich kann als NutzerIn Ausdauerspiele spielen, wo ich für verschiedene Sportarten Animationen von Tieren für die jeweilige Aktivität sehe.
+Wenn ich als NutzerIn Ausdauersport betreibe, möchte ich eine Animation eines laufenden Tieres sehen können.
+
+6. Ausdauersport-Pulskontrolle - H
+
+Aufwand:
+
+Arbeitsparket:
+
+Wenn ich als NutzerIn Ausdauerspiele spiele, bekomme ich vom Tier eine Feedback, ob ich im idealen Puls bereich liege.
+Wenn ich als NutzerIn Ausdauersport betreibe, möchte ich ein Feedback bekommen, ob ich im indealen Puls-Frequenz-Bereich liege.
+
+## Nice-To-Have Features
+
+7. Ausdauersport basic - H
 
 Aufwand:
 
 Arbeitsparket:
 
 Als NutzerIn möchte ich in der App angeben können, dass ich gerade einen Ausdauersport betreibe und dadurch Belohnungen wie Tiere oder Pflanzen bekommen. Am Anfang möchte ich eingeben können, wie lange ich Sport treiben möchte. Dadurch bekomme ich auch Statusmeldungen während dem Sport treiben, wie lange ich noch durchhalten soll.
-
-6. Ausdauersport advanced - H
-
-Aufwand:
-
-Arbeitsparket:
-
-Wenn ich als NutzerIn Ausdauersport betreibe, möchte ich eine Animation eines laufenden Tieres sehen können.
-
-7. Ausdauersport-Pulskontrolle - H
-
-Aufwand:
-
-Arbeitsparket:
-
-Wenn ich als NutzerIn Ausdauersport betreibe, möchte ich ein Feedback bekommen, ob ich im indealen Puls-Frequenz-Bereich liege.
-
-## Nice-To-Have Features
 
 # Technologien
 * Android-jdk
