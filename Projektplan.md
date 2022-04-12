@@ -59,7 +59,7 @@ Aufwand:
 
 Arbeitsparket:
 
-Als NutzerIn möchte ich, dass sie der dargestellte Teich an meine aktuelle (Durchschnitt aus den letzten 6 Stunden) Pulsfrequenz anpasst. Je höher die Puls-Fequenz (je gestresster der/die NutzerIn) ist, desdo gestresster werden die Tier und Pflanzen am Teich dargestellt. Die genauen Werte werden zu einem späteren Zeitpunkt festgelegt.
+Als NutzerIn möchte ich, dass sie der dargestellte Teich an meine aktuelle (Durchschnitt aus den letzten 6 Stunden) Pulsfrequenz anpasst. Je höher die Puls-Fequenz (je gestresster der/die NutzerIn) ist, desto gestresster werden die Tier und Pflanzen am Teich dargestellt. Die genauen Werte werden zu einem späteren Zeitpunkt festgelegt.
 
 
 5. Ausdauersportspiel- H
@@ -76,7 +76,7 @@ Aufwand:
 
 Arbeitsparket:
 
-Wenn ich als NutzerIn Ausdauerspiele spiele, bekomme ich vom Tier eine Feedback, ob ich im idealen Puls bereich liege.
+Wenn ich als NutzerIn Ausdauerspiele spiele, bekomme ich durch die Tieranimation ein Feedback, ob ich im idealen Puls bereich liege.
 
 ## Nice-To-Have Features
 
