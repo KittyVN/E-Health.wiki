@@ -95,4 +95,5 @@ Als NutzerIn möchte ich in der App angeben können, dass ich gerade einen Ausda
 # Technologien
 * Android-jdk
 * Google-Fit-API
+* Kotlin
 * ...
