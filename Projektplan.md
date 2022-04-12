@@ -93,7 +93,7 @@ Arbeitsparket:
 Als NutzerIn möchte ich in der App angeben können, dass ich gerade einen Ausdauersport betreibe und dadurch Belohnungen wie Tiere oder Pflanzen bekommen. Am Anfang möchte ich eingeben können, wie lange ich Sport treiben möchte. Dadurch bekomme ich auch Statusmeldungen während dem Sport treiben, wie lange ich noch durchhalten soll.
 
 # Technologien
-* Android-jdk
+* Android 9 / API 28
 * Google-Fit-API
 * Kotlin
 * ...
