@@ -27,7 +27,10 @@ Liste mit Meilensteine und Arbeitspakkkkete, wleche bis dahin erledigt sind.
 
 # Grober Plan mit Arbeitspaketen
 
+# User Cases
+
 # User Stories
+
 ## Basis-Features
 
 1. Google-Fit Verknüpfung - H
