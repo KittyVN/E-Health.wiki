@@ -3,9 +3,14 @@
 ## Problemstellung
 Ein hoher Puls ist gefährlich, besonders wenn er dauerhaft erhöht ist. Die Ursachen für einen erhöhten Puls sind vielfältig, wie zB. Übergewicht, Krankheiten oder Medikamente. Aber auch beeinflussbare Faktoren wie Rauchen, Koffeinkonsum oder Stress können den Puls erhöhen. Ein normaler Ruhepuls (dh. wenn sich der Körper in Ruhe befindet) beträgt bei Erwachsenen 70-80 Schläge pro Minute. Beträgt der Ruhepuls über einen längeren Zeitraum 90 Schlägen pro Minute oder mehr, gilt der Puls als gefährlich erhöht, da die vermehrten Schläge zu einer erhöhten Belastung des Herzmuskels und in Folge zu einer Schwächung des Herzens führen. Je höher der Puls, desto höher die Chancen auf einen früheren Tod. Sollte man einen zu hohen Puls haben macht es also durchaus Sinn zu versuchen, diesen zu senken. [1]
 
+***
+
 [1] https://www.praktischarzt.de/untersuchungen/puls-messen/hoher-puls, 13.04.2022
 
 ## Idee
+Die App "_Name_" soll hier zur Hilfe kommen. Das Ziel der Anwendung ist, mittels Gamification- und Serious-Game-Ansätzen eine längerfristige Pulssenkung herbeizuführen.
+
+
 
 # Teammitglieder
 
