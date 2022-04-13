@@ -7,8 +7,9 @@ Ein hoher Puls ist gefährlich, besonders wenn er dauerhaft erhöht ist. Die Urs
 
 ## Idee
 Die App "_Name_" soll hier zur Hilfe kommen. Das Ziel der Anwendung ist, mittels Gamification- und Serious-Game-Ansätzen eine längerfristige Pulssenkung herbeizuführen. 
-
-
+Beim Start der App erwartet die Benutzer*innen ein Bild eines Teiches. (Abb. 1)
+![pond_unstressed](https://user-images.githubusercontent.com/46967514/163239011-f41caff9-30cb-4e87-b7fd-a9c6e02b4e46.png)
+_Abb. 1 Teich beim Öffnen_
 
 # Teammitglieder
 
