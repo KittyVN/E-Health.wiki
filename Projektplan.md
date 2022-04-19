@@ -39,7 +39,7 @@ Liste mit Meilensteine und Arbeitspakkkkete, wleche bis dahin erledigt sind.
 
 # Grober Plan mit Arbeitspaketen
 
-# User Cases
+# Use Cases
 
 # User Stories
 
@@ -108,4 +108,5 @@ Als NutzerIn möchte ich in der App angeben können, dass ich gerade einen Ausda
 * Android 9 / API 28
 * Google-Fit-API
 * Kotlin
-* ...
+* Firebase
+* Photoshop
