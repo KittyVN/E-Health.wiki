@@ -21,9 +21,9 @@ Zur langfristigen Kontrolle des Pulses gibt es in der App auch die Möglichkeit,
 |Name              |Matrikelnummer|Rollen                |
 |------------------|--------------|----------------------|
 |Tobias Schäffel   |11712234      |Sensor-Beauftragter   |
-|Daniel Schermann  |11777772      |UX-Designer           |
-|Niklas Schuster   |11913637      |Grafik-Beauftragter   |
-|Ruth Slavicky     |00271551      |Sensor-Beauftragte, Dokumenten-Beauftragte    |
+|Daniel Schermann  |11777772      |Architekt, UX-Designer           |
+|Niklas Schuster   |11913637      |Grafik-Beauftragter, UX-Designer   |
+|Ruth Slavicky     |00271551      |Sensor-Beauftragte, Dokumenten-Beauftragte|
 
 # Rollen / Aufgaben
 * Architekt
