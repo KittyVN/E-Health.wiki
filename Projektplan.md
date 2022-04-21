@@ -26,11 +26,16 @@ Zur langfristigen Kontrolle des Pulses gibt es in der App auch die Möglichkeit,
 |Ruth Slavicky     |00271551      |Sensor-Beauftragte, Dokumenten-Beauftragte|
 
 # Rollen / Aufgaben
-* Architekt
-* UX-Designer
-* Sensor-Beauftragte
-* Grafik-Beauftragter
-* Dokumenten-Beauftragte
+* Architekt: 
+Generelle Projektstruktur festlegen und das initiale Projekt erstellen. Außerdem Erstellung eines internen, simplen Mock-ups zur Erfassung der notwendigen Funktionen
+* UX-Designer: 
+Erstellung der Programm Oberfläche, in einer Art, damit sie für alle Nutzer gut zu verwenden ist. Vor allem auf die Usability und den generellen Spaßfaktor während der Benutzung wird geachtet.
+* Sensor-Beauftragte: 
+Erarbeitung wie man die Sensoren einer Smartwatch für die App nutzen kann. Außerdem anschließend die Datenverbindung zwischen Smartwatch und der App erstellen.
+* Grafik-Beauftragter: 
+Erstellung der Prototypischen Grafiken, welche in der App benötigt werden. Beispiel dafür sind Gifs für den Teich auf der Hauptseite und eine Laufbahn mit Tier für das spezifische Laufsportspiel.
+* Dokumenten-Beauftragte: 
+Beauftragt mit der Erstellung und Erarbeitung der wichtigsten Punkte, welche für Zwischenpräsentation und Endpräsentation benötigt sind. 
 
 # Methodik / Projektmanagment
 TODO: Kurze Beschreibung
