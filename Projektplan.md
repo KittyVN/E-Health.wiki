@@ -1,9 +1,11 @@
 # Projektbeschreibung
 
-## Problemstellung
-Ein hoher Puls ist gefährlich, besonders wenn er dauerhaft erhöht ist. Die Ursachen für einen erhöhten Puls sind vielfältig, wie zB. Übergewicht, Krankheiten oder Medikamente. Aber auch beeinflussbare Faktoren wie Rauchen, Koffeinkonsum oder Stress können den Puls erhöhen. Ein normaler Ruhepuls (dh. wenn sich der Körper in Ruhe befindet) beträgt bei Erwachsenen 70-80 Schläge pro Minute. Beträgt der Ruhepuls über einen längeren Zeitraum 90 Schlägen pro Minute oder mehr, gilt der Puls als gefährlich erhöht, da die vermehrten Schläge zu einer erhöhten Belastung des Herzmuskels und in Folge zu einer Schwächung des Herzens führen. Je höher der Puls, desto höher die Chancen auf einen früheren Tod. Sollte man einen zu hohen Puls haben macht es also durchaus Sinn zu versuchen, diesen zu senken. [1]
+Todo: Wissenschaftliche Quellen ergänzen
 
-[1] https://www.praktischarzt.de/untersuchungen/puls-messen/hoher-puls, 13.04.2022
+## Problemstellung
+Ein hoher Puls ist gefährlich, besonders wenn er dauerhaft erhöht ist. Die Ursachen für einen erhöhten Puls sind vielfältig, wie zB. Übergewicht, Krankheiten oder Medikamente. Aber auch beeinflussbare Faktoren wie Rauchen, Koffeinkonsum oder Stress können den Puls erhöhen. Ein normaler Ruhepuls (dh. wenn sich der Körper in Ruhe befindet) beträgt bei Erwachsenen 70-80 Schläge pro Minute. Beträgt der Ruhepuls über einen längeren Zeitraum 90 Schlägen pro Minute oder mehr, gilt der Puls als gefährlich erhöht, da die vermehrten Schläge zu einer erhöhten Belastung des Herzmuskels und in Folge zu einer Schwächung des Herzens führen. Je höher der Puls, desto höher die Chancen auf einen früheren Tod. [1] Sollte man einen zu hohen Puls haben macht es also durchaus Sinn zu versuchen, diesen zu senken.
+
+[1] O’Neal, Wesley T., et al. “Heart Rate and Ischemic Stroke: The Reasons for Geographic and Racial Differences in Stroke (Regards) Study.” International Journal of Stroke, vol. 10, no. 8, Dec. 2015, pp. 1229–1235, doi:10.1111/ijs.12620.
 
 ## Idee
 Die App "_Name_" soll hier zur Hilfe kommen. Das Ziel der Anwendung ist, mittels Gamification- und Serious-Game-Ansätzen eine längerfristige Pulssenkung herbeizuführen. Dabei verwendet sie Pulsdaten aus Google's Health-Anwendung Google Fit, die mithilfe einer Smartwatch aufgezeichnet werden.  
