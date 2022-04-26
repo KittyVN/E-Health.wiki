@@ -35,7 +35,7 @@ SHA1 Key = den vorher rauskopierten
 
 ![image](https://user-images.githubusercontent.com/43379461/165322689-9a1df272-e7e4-4f3b-81a3-ca6de5f1ec27.png)
 
-**FERTIG **  
+**FERTIG**  
 (das "it may take 5min to few hours to accept isn blödsinn, sollt sofort hinhaun)  
 Zusätzliche Emailadressen für Google Fit Accounts könnts im Reiter "oAuth consent screen" im Google Cloud Projekt dazuschreiben  
 
