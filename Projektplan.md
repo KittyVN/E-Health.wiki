@@ -112,13 +112,13 @@ Arbeitsparket:
 Als NutzerIn möchte ich in der App angeben können, dass ich gerade einen Ausdauersport betreibe und dadurch Belohnungen wie Tiere oder Pflanzen bekommen. Am Anfang möchte ich eingeben können, wie lange ich Sport treiben möchte. Dadurch bekomme ich auch Statusmeldungen während dem Sport treiben, wie lange ich noch durchhalten soll.
 
 # Technologien
-* Android 9 / API 28
-Die App wird ausschließlich für das Android Betriebssystem geschrieben.
-* Google-Fit-API
-Die Anmeldung in der App wird mittels Google Account gemanaged. Google-Fit wird zur Kopplung der Smartwatch an die App und zur Speicherung von Pulsdaten benutzt. Damit ersparen wir uns eine eigene Integration der Smartwatch in der App und beseitigt auch das Problem unterschiedliche Smartwatches unterschiedlich zu integrieren, da von Google Fit bereits mehrere Watches unterstützt werden. Ebenfalls fällt dadurch das Problem der Speicherung von Pulsdaten, da dies ebenfalls Google Fit managed. Unsere App koppelt mit der Google-Fit-API an den Google-Fit Account und liest von dort die Daten.
-* Kotlin
+* Android 9 / API 28  
+  Die App wird ausschließlich für das Android Betriebssystem geschrieben.
+* Google-Fit-API  
+Google-Fit wird zur Kopplung der Smartwatch an die App und zur Speicherung von Pulsdaten benutzt. Damit ersparen wir uns eine eigene Integration der Smartwatch in der App und beseitigt auch das Problem unterschiedliche Smartwatches unterschiedlich zu integrieren, da von Google Fit bereits mehrere Watches unterstützt werden. Ebenfalls fällt dadurch das Problem der Speicherung von Pulsdaten, da dies ebenfalls Google Fit managed. Unsere App koppelt mit der Google-Fit-API an den Google-Fit Account und liest von dort die Daten.
+* Kotlin  
 Als Programmiersprache wurde Kotlin gewählt.
-* Firebase
+* Firebase  
 Falls zusätzlicher Speicherbedarf zu den Google Fit Daten anfällt, was möglicherweise bei den Nice-to-Have User Stories der Fall sein kann, würde dafür aufgrund einfacher Integration Firebase verwendet werden.
-* Photoshop
+* Photoshop  
 Anfällige Bilder und benütigte GIFs werden selbstständig in Photoshop erstellt.
