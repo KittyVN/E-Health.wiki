@@ -115,7 +115,7 @@ Als NutzerIn möchte ich in der App angeben können, dass ich gerade einen Ausda
 * Android 9 / API 28  
   Die App wird ausschließlich für das Android Betriebssystem geschrieben.
 * Google-Fit-API  
-Google-Fit wird zur Kopplung der Smartwatch an die App und zur Speicherung von Pulsdaten benutzt. Damit ersparen wir uns eine eigene Integration der Smartwatch in der App und beseitigt auch das Problem unterschiedliche Smartwatches unterschiedlich zu integrieren, da von Google Fit bereits mehrere Watches unterstützt werden. Ebenfalls vereinfacht die Kopplung mit Gooogle Fit das Problem der Speicherung von Pulsdaten, da dies schon Google Fit managed. Unsere App koppelt mit der Google-Fit-API an den Google-Fit Account und liest von dort die Daten.
+Google-Fit wird zur Kopplung der Smartwatch an die App und zur Speicherung von Pulsdaten benutzt. Damit ersparen wir uns eine eigene Integration der Smartwatch in der App und beseitigt auch das Problem unterschiedliche Smartwatches unterschiedlich zu integrieren, da von Google Fit bereits mehrere Watches unterstützt werden. Ebenfalls vereinfacht die Kopplung mit Google Fit das Problem der Speicherung von Pulsdaten, da dies schon Google Fit managed. Unsere App koppelt also mit der Google-Fit-API an den Google-Fit Account und liest von dort die Daten.
 * Kotlin  
 Als Programmiersprache wurde Kotlin gewählt.
 * Firebase  
