@@ -66,7 +66,7 @@ Aufwand:
 
 Arbeitsparket:
 
-Als NutzerIn möchte ich, meine Langzeit-Puls in einer Statistik angezeigt bekommen. Diese Anzeige soll für folgende Zeiträume möglich sein: Tag, Woche. Mit der Statistik lassen sich Werte der letzten 2 Monate abrufen.
+Als NutzerIn möchte ich, meine Langzeit-Puls in einer Statistik angezeigt bekommen. Diese Anzeige soll für folgende Zeiträume möglich sein: Tag, Woche.
 
 3. Teich basic - H
 
@@ -74,7 +74,7 @@ Aufwand:
 
 Arbeitsparket:
 
-Als NutzerIn möchte ich einen Teich angezeigt bekommen.
+Als NutzerIn möchte ich eine Landschaft mit einem Teich und Tieren angezeigt bekommen.
 
 4. Teich advanced - H
 
@@ -82,7 +82,7 @@ Aufwand:
 
 Arbeitsparket:
 
-Als NutzerIn möchte ich, dass sie der dargestellte Teich an meine aktuelle (Durchschnitt aus den letzten 6 Stunden) Pulsfrequenz anpasst. Je höher die Puls-Fequenz (je gestresster der/die NutzerIn) ist, desto gestresster werden die Tier und Pflanzen am Teich dargestellt. Die genauen Werte werden zu einem späteren Zeitpunkt festgelegt.
+Als NutzerIn möchte ich, dass sich der dargestellte Teich und die Tiere an meinen Ruhepuls der letzten sechs Stunden anpasst. Je höher der Ruhepuls ist, desto gestresster/deprissiver werden die Tier und Pflanzen am Teich dargestellt. 
 
 
 5. Ausdauersportspiel- H
@@ -110,6 +110,14 @@ Aufwand:
 Arbeitsparket:
 
 Als NutzerIn möchte ich in der App angeben können, dass ich gerade einen Ausdauersport betreibe und dadurch Belohnungen wie Tiere oder Pflanzen bekommen. Am Anfang möchte ich eingeben können, wie lange ich Sport treiben möchte. Dadurch bekomme ich auch Statusmeldungen während dem Sport treiben, wie lange ich noch durchhalten soll.
+
+8. Sportlermodus- H
+
+Aufwand:
+
+Arbeitsparket:
+
+Als NutzerIn kann ich in der App angeben, ob ich regelmäßig Sport betreibe oder nicht. Entsprechend würde die Auswertung vom Ruhepuls für User Storie 4 anders ausfallen.
 
 # Technologien
 * Android 9 / API 28  
