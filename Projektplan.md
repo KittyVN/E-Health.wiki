@@ -82,7 +82,7 @@ Aufwand:
 
 Arbeitsparket:
 
-Als NutzerIn möchte ich, dass sich der dargestellte Teich und die Tiere an meinen Ruhepuls der letzten sechs Stunden anpasst. Je höher der Ruhepuls ist, desto gestresster/deprissiver werden die Tier und Pflanzen am Teich dargestellt. 
+Als NutzerIn möchte ich, dass sich der dargestellte Teich und die Tiere an meinen Ruhepuls der letzten sechs Stunden anpasst. Je höher der Ruhepuls ist, desto gestresster/deprissiver/inaktiver werden die Tier und Pflanzen am Teich dargestellt. 
 
 
 5. Ausdauersportspiel- H
