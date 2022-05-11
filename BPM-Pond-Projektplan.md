@@ -73,21 +73,12 @@ _Abb. 2: Gantt-Diagramm_
 
 ## Nice-To-Have Features
 
-7. Ausdauersport achievments- H
-
-Aufwand:
-
-Arbeitsparket:
-
-Als NutzerIn möchte ich in der App angeben können, dass ich gerade einen Ausdauersport betreibe und dadurch Belohnungen wie Tiere oder Pflanzen bekommen. Am Anfang möchte ich eingeben können, wie lange ich Sport treiben möchte. Dadurch bekomme ich auch Statusmeldungen während dem Sport treiben, wie lange ich noch durchhalten soll.
-
-8. Sportlermodus- H
-
-Aufwand:
-
-Arbeitsparket:
-
-Als NutzerIn kann ich in der App angeben, ob ich regelmäßig Sport betreibe oder nicht. Entsprechend würde die Auswertung vom Ruhepuls für User Storie 4 anders ausfallen.
+|Task IDs |Titel|Beschreibung|Aufwand|Priorität (Hoch - Mittel - Niedrig)|
+|---------|-----|------------|-------|---------|
+| 24 | Sportlermodus | Als NutzerIn kann ich in der App angeben, ob ich regelmäßig Sport betreibe oder nicht. Entsprechend würde die Auswertung des Ruhepuls für User „Teich advanced“ anders ausfallen. | 6 h | H |
+| 24 | Ausdauersport Belohnungen | Als NutzerIn möchte ich in der App angeben können, dass ich gerade einen Ausdauersport betreibe und dadurch Belohnungen wie Tiere oder Pflanzen bekommen. Am Anfang möchte ich eingeben können, wie lange ich Sport treiben möchte. Dadurch bekomme ich auch Statusmeldungen, während dem Sport treiben, wie lange ich noch durchhalten soll.| 15 h | M |
+| 24 | Entspannungsübungen | Als NutzerIn möchte ich, dass die App ein Angebot an Entspannungsübungen hat. Diese sollen dazu beitragen im Moment den Puls senken zu können.| 15 h | N |
+| 24 | Wear-OS App | Als NutzerIn möchte ich die App auch mittels Smartwatch (mit Wear-OS Betriebssystem) steuern können. Ins besonderes möchte ich eine Ausdauersporteinheit starten und beenden können. Zusätzlich sollen auch einfache Atemübungen zur Entspannung möglich sein. | 40 h | N |
 
 # Technologien
 * Android 9 / API 28  
