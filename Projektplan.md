@@ -123,10 +123,10 @@ Als NutzerIn kann ich in der App angeben, ob ich regelmäßig Sport betreibe ode
 * Android 9 / API 28  
   Die App wird ausschließlich für das Android Betriebssystem geschrieben.
 * Google-Fit-API  
-Google-Fit wird zur Kopplung der Smartwatch an die App und zur Speicherung von Pulsdaten benutzt. Damit ersparen wir uns eine eigene Integration der Smartwatch in der App und beseitigt auch das Problem unterschiedliche Smartwatches unterschiedlich zu integrieren, da von Google Fit bereits mehrere Watches unterstützt werden. Ebenfalls vereinfacht die Kopplung mit Google Fit das Problem der Speicherung von Pulsdaten, da dies schon Google Fit managed. Unsere App koppelt also mit der Google-Fit-API an den Google-Fit Account und liest von dort die Daten.
+Google-Fit wird zur Kopplung der Smartwatch an die App und zur Speicherung von Pulsdaten und Aktivitätsdaten benutzt. Damit ersparen wir uns eine eigene Integration der Smartwatch in der App und beseitigt das Problem unterschiedlicher Anbindungen von unterschiedlichen Smartwatches, da von Google Fit bereits mehrere Watches unterstützt werden. Ebenfalls vereinfacht die Kopplung mit Google Fit das Problem der Speicherung von Pulsdaten und Aktivitätsdaten. Unsere App kann mit der Google-Fit-API an den gewünschten Google-Fit Account gekoppelt werden und liest von dort die Daten aus.
 * Kotlin  
 Als Programmiersprache wurde Kotlin gewählt.
-* Firebase  
-Falls zusätzlicher Speicherbedarf zu den Google Fit Daten anfällt, was möglicherweise bei den Nice-to-Have User Stories der Fall sein kann, würde dafür aufgrund einfacher Integration Firebase verwendet werden.
+* Firebase (Optional)   
+Falls es möglich ist, Nice-To-Have Features umzusetzen, wird hierfür ein weiterer Speicherort benötigt. Dabei handelt es sich um Daten, welche nicht in der Google-Fit-API abgebildet werden können. Dafür würden wird Firebase verwenden, da hier eine einfache Integration möglich ist.
 * Photoshop  
-Anfällige Bilder und benütigte GIFs werden selbstständig in Photoshop erstellt.
+Anfällige Bilder und benötigte GIFs werden selbstständig in Photoshop erstellt.
