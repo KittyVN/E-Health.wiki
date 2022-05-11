@@ -52,7 +52,7 @@ Als Versions-Verwaltung wird ein Git-Hub-Projekt genutzt, wobei das Team für je
 
 ## Gantt-Diagramm mit Meilensteinen und Arbeitspaketen
 
-![Arbeitspakete](https://user-images.githubusercontent.com/102613859/167869202-2502b52a-cc16-43a5-b2fc-21a46e283d8e.jpg)
+![Arbeitspakete](https://user-images.githubusercontent.com/102613859/167932754-1673c3b2-f9ba-4561-8fb4-4b2fab0a0788.jpg)
 _Abb. 2: Gantt-Diagramm_
 
 # Use Cases
@@ -69,22 +69,23 @@ _Abb. 2: Gantt-Diagramm_
 
 |Task IDs              |Titel|Beschreibung|Aufwand|
 |------------------|--------------|----------------------|-----|
-|5, 6, 7 |Google-Fit Verknüpfung|Als NutzerIn möchte ich, mein Google-Fit Profil mit der App verknüpfen können, um vom Model der Smartwatch unabhängig zu sein.   | 10 h |
-|13  |Langzeit-Puls-Statistik|Als NutzerIn möchte ich, meine Langzeit-Puls in einer Statistik angezeigt bekommen. Diese Anzeige soll für folgende Zeiträume möglich sein: Tag, Woche.| 8 h |
-|10, 11, 14 |Teich basic|Als NutzerIn möchte ich eine Landschaft mit einem Teich und Tieren angezeigt bekommen.| 10 h |
-|9, 14   |Teich advanced|Als NutzerIn möchte ich, dass sich der dargestellte Teich und die Tiere an meinen Ruhepuls der letzten sechs Stunden anpasst. Je höher der Ruhepuls ist, desto gestresster/depressiver/inaktiver werden die Tiere und Pflanzen am Teich dargestellt. | 10 h |
-|15, 20 |Ausdauersportspiel | Ich kann als NutzerIn Ausdauerspiele spielen, wo ich für verschiedene Sportarten Animationen von Tieren für die jeweilige Aktivität sehe. | 10 h |
-|16, 20 | Ausdauerspiel-Pulskontrolle |Wenn ich als NutzerIn Ausdauerspiele spiele, bekomme ich durch die Tieranimation ein Feedback, ob ich im idealen Pulsbereich liege.| 10 h |
+| 5, 6, 7 | Google-Fit Verknüpfung|Als NutzerIn möchte ich, mein Google-Fit Profil mit der App verknüpfen können, um vom Model der Smartwatch unabhängig zu sein.   | 10 h |
+| 13 | Langzeit-Puls-Statistik|Als NutzerIn möchte ich, meine Langzeit-Puls in einer Statistik angezeigt bekommen. Diese Anzeige soll für folgende Zeiträume möglich sein: Tag, Woche.| 8 h |
+| 10, 11, 14 | Teich basic|Als NutzerIn möchte ich eine Landschaft mit einem Teich und Tieren angezeigt bekommen.| 10 h |
+| 9, 14 | Teich advanced|Als NutzerIn möchte ich, dass sich der dargestellte Teich und die Tiere an meinen Ruhepuls der letzten sechs Stunden anpasst. Je höher der Ruhepuls ist, desto gestresster/depressiver/inaktiver werden die Tiere und Pflanzen am Teich dargestellt. | 10 h |
+| 15, 20 | Ausdauersportspiel | Ich kann als NutzerIn Ausdauerspiele spielen, wo ich für verschiedene Sportarten Animationen von Tieren für die jeweilige Aktivität sehe. | 10 h |
+| 16, 20 | Ausdauerspiel-Pulskontrolle |Wenn ich als NutzerIn Ausdauerspiele spiele, bekomme ich durch die Tieranimation ein Feedback, ob ich im idealen Pulsbereich liege.| 10 h |
+| 21 | Anleitung & wichtige Informationen | Als NutzerIn möchte ich die Möglichkeit haben mehr Hintergrundinformationen über die App zu erhalten. Zusätzlich sollen hier auch der Warnhinweis eingebracht werden, dass es sich um kein Medizinprodukt handelt und bei Auffälligkeiten ein Arzt aufgesucht werden soll. | 7 h |
 
 
 ## Nice-To-Have Features
 
 |Task IDs |Titel|Beschreibung|Aufwand|Priorität (Hoch - Mittel - Niedrig)|
 |---------|-----|------------|-------|---------|
-| 24 | Sportlermodus | Als NutzerIn kann ich in der App angeben, ob ich regelmäßig Sport betreibe oder nicht. Entsprechend würde die Auswertung des Ruhepuls für User „Teich advanced“ anders ausfallen. | 6 h | H |
-| 24 | Ausdauersport Belohnungen | Als NutzerIn möchte ich in der App angeben können, dass ich gerade einen Ausdauersport betreibe und dadurch Belohnungen wie Tiere oder Pflanzen bekommen. Am Anfang möchte ich eingeben können, wie lange ich Sport treiben möchte. Dadurch bekomme ich auch Statusmeldungen, während dem Sport treiben, wie lange ich noch durchhalten soll.| 15 h | M |
-| 24 | Entspannungsübungen | Als NutzerIn möchte ich, dass die App ein Angebot an Entspannungsübungen hat. Diese sollen dazu beitragen im Moment den Puls senken zu können.| 15 h | N |
-| 24 | Wear-OS App | Als NutzerIn möchte ich die App auch mittels Smartwatch (mit Wear-OS Betriebssystem) steuern können. Ins besonderes möchte ich eine Ausdauersporteinheit starten und beenden können. Zusätzlich sollen auch einfache Atemübungen zur Entspannung möglich sein. | 40 h | N |
+| 23 | Sportlermodus | Als NutzerIn kann ich in der App angeben, ob ich regelmäßig Sport betreibe oder nicht. Entsprechend würde die Auswertung des Ruhepuls für User „Teich advanced“ anders ausfallen. | 6 h | H |
+| 23 | Ausdauersport Belohnungen | Als NutzerIn möchte ich in der App angeben können, dass ich gerade einen Ausdauersport betreibe und dadurch Belohnungen wie Tiere oder Pflanzen bekommen. Am Anfang möchte ich eingeben können, wie lange ich Sport treiben möchte. Dadurch bekomme ich auch Statusmeldungen, während dem Sport treiben, wie lange ich noch durchhalten soll.| 15 h | M |
+| 23 | Entspannungsübungen | Als NutzerIn möchte ich, dass die App ein Angebot an Entspannungsübungen hat. Diese sollen dazu beitragen im Moment den Puls senken zu können.| 15 h | N |
+| 23 | Wear-OS App | Als NutzerIn möchte ich die App auch mittels Smartwatch (mit Wear-OS Betriebssystem) steuern können. Ins besonderes möchte ich eine Ausdauersporteinheit starten und beenden können. Zusätzlich sollen auch einfache Atemübungen zur Entspannung möglich sein. | 40 h | N |
 
 # Technologien
 * Android 9 / API 28  
