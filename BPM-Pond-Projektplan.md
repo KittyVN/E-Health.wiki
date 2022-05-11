@@ -1,3 +1,14 @@
+# Teammitglieder
+
+## Gruppe 6
+
+|Name              |Matrikelnummer|Rollen                |
+|------------------|--------------|----------------------|
+|Tobias Schäffel   |11712234      |Sensor-Beauftragter   |
+|Daniel Schermann  |11777772      |Architekt, UX-Designer           |
+|Niklas Schuster   |11913637      |Grafik-Beauftragter, UX-Designer   |
+|Ruth Slavicky     |00271551      |Sensor-Beauftragte, Dokumenten-Beauftragte|
+
 # Projektbeschreibung
 
 Todo: Wissenschaftliche Quellen ergänzen
@@ -8,7 +19,7 @@ Ein hoher Puls ist gefährlich, besonders wenn er dauerhaft erhöht ist. Die Urs
 [1] O’Neal, Wesley T., et al. “Heart Rate and Ischemic Stroke: The Reasons for Geographic and Racial Differences in Stroke (Regards) Study.” International Journal of Stroke, vol. 10, no. 8, Dec. 2015, pp. 1229–1235, doi:10.1111/ijs.12620.
 
 ## Idee
-Die App "_Name_" soll hier zur Hilfe kommen. Das Ziel der Anwendung ist, mittels Gamification- und Serious-Game-Ansätzen eine längerfristige Pulssenkung herbeizuführen. Dabei verwendet sie Pulsdaten aus Google's Health-Anwendung Google Fit, die mithilfe einer Smartwatch aufgezeichnet werden.  
+Die App "BPM-Pond" soll hier zur Hilfe kommen. Das Ziel der Anwendung ist, mittels Gamification- und Serious-Game-Ansätzen eine längerfristige Pulssenkung herbeizuführen. Dabei verwendet sie Pulsdaten aus Google's Health-Anwendung Google Fit, die mithilfe einer Smartwatch aufgezeichnet werden.  
 Beim Start der App erwartet die Benutzer\*innen ein Bild eines Teiches. Um den Teich herum befinden sich verschiedene Tiere. (Abb. 1) Das Verhalten der Tiere hängt vom durchschnittlichen Puls der letzten 6 Stunden ab. Ist der Puls zu hoch, beginnen die Tiere, ein gestresstes Verhalten zu zeigen (zB. zittern). Somit bekommen die Nutzer\*innen direkt beim Start der App visuelles Feedback über die Höhe ihres Pulses.  
 ![stufe_1](https://user-images.githubusercontent.com/43379461/167699652-e6ee7243-77cc-4346-9a61-d0635e7ba060.png)
 _Abb. 1: Teich beim Öffnen der App (Skizze ohne Animationen)_  
@@ -17,15 +28,6 @@ Ausdauersport ist ideal, um den Herzmuskel zu trainieren und so den Puls länger
 Zur langfristigen Kontrolle des Pulses gibt es in der App auch die Möglichkeit, sich Statistiken über auswählte Zeiträume anzusehen.
 
 [1] https://www.praktischarzt.de/untersuchungen/puls-messen/hoher-puls, 13.04.2022
-
-# Teammitglieder
-
-|Name              |Matrikelnummer|Rollen                |
-|------------------|--------------|----------------------|
-|Tobias Schäffel   |11712234      |Sensor-Beauftragter   |
-|Daniel Schermann  |11777772      |Architekt, UX-Designer           |
-|Niklas Schuster   |11913637      |Grafik-Beauftragter, UX-Designer   |
-|Ruth Slavicky     |00271551      |Sensor-Beauftragte, Dokumenten-Beauftragte|
 
 # Rollen / Aufgaben
 * Architekt: 
