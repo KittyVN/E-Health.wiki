@@ -40,7 +40,7 @@ Erstellung der Prototypischen Grafiken, welche in der App benötigt werden. Beis
 Beauftragt mit der Erstellung und Erarbeitung der wichtigsten Punkte, welche für Zwischenpräsentation und Endpräsentation benötigt sind. 
 
 # Methodik / Projektmanagment
-Für unser Projekt nutzt das Team den Projektmanagement-Ansatz von Kanban. Es wurde ein Board im Git-Hub-Projekt implementiert mit folgenden Status (To do, In work, Review und Done). Für jeden Task gibt es ein Issue, welches diese Status durchläuft. Unsere Tasks wurden auch grob in Arbeitspakete aufgeteilt und in ein Gant-Diagramm eingetragen.
+Für unser Projekt nutzt das Team den Projektmanagement-Ansatz von Kanban. Es wurde ein Board im Git-Hub-Projekt implementiert mit folgenden Status (To do, In work, Review und Done). Für jeden Task gibt es ein Issue, welches diese Status durchläuft. Unsere Tasks wurden auch grob in Arbeitspakete aufgeteilt und in ein Gantt-Diagramm eingetragen.
 
 Das Team bespricht sich jeden Dienstag in einem wöchentlichen Jour-Fix über die nächsten Tasks und über die erbrachte Leistung der letzten Woche. Vor Präsentationen finden extra Meetings statt.
 
@@ -48,10 +48,10 @@ Als Kommunikationsplattform wird ein Discord-Server genutzt.
 
 Als Versions-Verwaltung wird ein Git-Hub-Projekt genutzt, wobei das Team für jeden Task einen eigen Branch verwendet, welcher in Absprache wieder gemergt wird.
 
-## Gant-Diagramm mit Meilensteinen und Arbeitspaketen
+## Gantt-Diagramm mit Meilensteinen und Arbeitspaketen
 
 ![Arbeitspakete](https://user-images.githubusercontent.com/102613859/167869202-2502b52a-cc16-43a5-b2fc-21a46e283d8e.jpg)
-_Abb. 2: Gant-Diagramm_
+_Abb. 2: Gantt-Diagramm_
 
 # Use Cases
 
