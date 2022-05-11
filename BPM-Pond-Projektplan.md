@@ -57,6 +57,12 @@ _Abb. 2: Gantt-Diagramm_
 
 # Use Cases
 
+1. Etwas zu hoher Puls
+2. Viel zu hoher Puls App + Arzt
+3. Spielerischer Aspekt für Pulsüberwachung
+4. Gamifizierung für mehr Ausdauersport
+
+
 # User Stories
 
 ## Basis-Features
