@@ -50,7 +50,8 @@ Als Versions-Verwaltung wird ein Git-Hub-Projekt genutzt, wobei das Team für je
 
 ## Gant-Diagramm mit Meilensteinen und Arbeitspaketen
 
-
+![Arbeitspakete](https://user-images.githubusercontent.com/102613859/167869202-2502b52a-cc16-43a5-b2fc-21a46e283d8e.jpg)
+_Abb. 2: Gant-Diagramm_
 
 # Use Cases
 
