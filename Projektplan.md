@@ -48,10 +48,9 @@ Als Kommunikationsplattform wird ein Discord-Server genutzt.
 
 Als Versions-Verwaltung wird ein Git-Hub-Projekt genutzt, wobei das Team für jeden Task einen eigen Branch verwendet, welcher in Absprache wieder gemergt wird.
 
-## Meilensteine
-Liste mit Meilensteine und Arbeitspakkkkete, wleche bis dahin erledigt sind.
+## Gant-Diagramm mit Meilensteinen und Arbeitspaketen
 
-# Grober Plan mit Arbeitspaketen
+
 
 # Use Cases
 
