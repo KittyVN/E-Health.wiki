@@ -61,54 +61,15 @@ _Abb. 2: Gantt-Diagramm_
 
 ## Basis-Features
 
-1. Google-Fit Verknüpfung - H
+|Task IDs              |Titel|Beschreibung|Aufwand|
+|------------------|--------------|----------------------|-----|
+|5, 6, 7 |Google-Fit Verknüpfung|Als NutzerIn möchte ich, mein Google-Fit Profil mit der App verknüpfen können, um vom Model der Smartwatch unabhängig zu sein.   | 10 h |
+|13  |Langzeit-Puls-Statistik|Als NutzerIn möchte ich, meine Langzeit-Puls in einer Statistik angezeigt bekommen. Diese Anzeige soll für folgende Zeiträume möglich sein: Tag, Woche.| 8 h |
+|10, 11, 14 |Teich basic|Als NutzerIn möchte ich eine Landschaft mit einem Teich und Tieren angezeigt bekommen.| 10 h |
+|9, 14   |Teich advanced|Als NutzerIn möchte ich, dass sich der dargestellte Teich und die Tiere an meinen Ruhepuls der letzten sechs Stunden anpasst. Je höher der Ruhepuls ist, desto gestresster/depressiver/inaktiver werden die Tiere und Pflanzen am Teich dargestellt. | 10 h |
+|15, 20 |Ausdauersportspiel | Ich kann als NutzerIn Ausdauerspiele spielen, wo ich für verschiedene Sportarten Animationen von Tieren für die jeweilige Aktivität sehe. | 10 h |
+|16, 20 | Ausdauerspiel-Pulskontrolle |Wenn ich als NutzerIn Ausdauerspiele spiele, bekomme ich durch die Tieranimation ein Feedback, ob ich im idealen Pulsbereich liege.| 10 h |
 
-Aufwand: 
-
-Arbeitsparket:
-
-Als NutzerIn möchte ich mein, Google-Fit Profil mit der App verknüpfen können, um vom Model der Smartwatch unabhängig zu sein.
-
-2. Langzeit-Puls-Statistik- H
-
-Aufwand:
-
-Arbeitsparket:
-
-Als NutzerIn möchte ich, meine Langzeit-Puls in einer Statistik angezeigt bekommen. Diese Anzeige soll für folgende Zeiträume möglich sein: Tag, Woche.
-
-3. Teich basic - H
-
-Aufwand:
-
-Arbeitsparket:
-
-Als NutzerIn möchte ich eine Landschaft mit einem Teich und Tieren angezeigt bekommen.
-
-4. Teich advanced - H
-
-Aufwand:
-
-Arbeitsparket:
-
-Als NutzerIn möchte ich, dass sich der dargestellte Teich und die Tiere an meinen Ruhepuls der letzten sechs Stunden anpasst. Je höher der Ruhepuls ist, desto gestresster/deprissiver/inaktiver werden die Tier und Pflanzen am Teich dargestellt. 
-
-
-5. Ausdauersportspiel- H
-
-Aufwand:
-
-Arbeitsparket:
-
-Ich kann als NutzerIn Ausdauerspiele spielen, wo ich für verschiedene Sportarten Animationen von Tieren für die jeweilige Aktivität sehe.
-
-6. Ausdauerspiel-Pulskontrolle - H
-
-Aufwand:
-
-Arbeitsparket:
-
-Wenn ich als NutzerIn Ausdauerspiele spiele, bekomme ich durch die Tieranimation ein Feedback, ob ich im idealen Puls bereich liege.
 
 ## Nice-To-Have Features
 
