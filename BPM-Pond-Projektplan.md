@@ -82,7 +82,7 @@ _Abb. 2: Gantt-Diagramm_
 
 |Task IDs |Titel|Beschreibung|Aufwand|Priorität (Hoch - Mittel - Niedrig)|
 |---------|-----|------------|-------|---------|
-| 23 | Sportlermodus | Als NutzerIn kann ich in der App angeben, ob ich regelmäßig Sport betreibe oder nicht. Entsprechend würde die Auswertung des Ruhepuls für User „Teich advanced“ anders ausfallen. | 6 h | H |
+| 23 | Zusatzinfos | Als NutzerIn kann ich in der App mein Alter angeben, und ob ich regelmäßig Sport betreibe oder nicht. Entsprechend würde die Auswertung des Ruhepuls für User „Teich advanced“ anders ausfallen und die Auswertung der Target Heart Rate für das Sportspiel. | 6 h | H |
 | 23 | Ausdauersport Belohnungen | Als NutzerIn möchte ich in der App angeben können, dass ich gerade einen Ausdauersport betreibe und dadurch Belohnungen wie Tiere oder Pflanzen bekommen. Am Anfang möchte ich eingeben können, wie lange ich Sport treiben möchte. Dadurch bekomme ich auch Statusmeldungen, während dem Sport treiben, wie lange ich noch durchhalten soll.| 15 h | M |
 | 23 | Entspannungsübungen | Als NutzerIn möchte ich, dass die App ein Angebot an Entspannungsübungen hat. Diese sollen dazu beitragen im Moment den Puls senken zu können.| 15 h | N |
 | 23 | Wear-OS App | Als NutzerIn möchte ich die App auch mittels Smartwatch (mit Wear-OS Betriebssystem) steuern können. Ins besonderes möchte ich eine Ausdauersporteinheit starten und beenden können. Zusätzlich sollen auch einfache Atemübungen zur Entspannung möglich sein. | 40 h | N |
