@@ -28,6 +28,7 @@ Ausdauersport ist ideal, um den Herzmuskel zu trainieren und so den Puls länger
 Zur langfristigen Kontrolle des Pulses gibt es in der App auch die Möglichkeit, sich Statistiken über auswählte Zeiträume anzusehen.
 
 [1] Carter, J.B., Banister, E.W. & Blaber, A.P. Effect of Endurance Exercise on Autonomic Control of Heart Rate. Sports Med 33, 33–46 (2003). https://doi.org/10.2165/00007256-200333010-00003, 15.05.2022
+
 [2] van Dixhoorn, J., White, A., Relaxation therapy for rehabilitation and prevention in ischaemic heart disease: a systematic review and meta-analysis, European journal of cardiovascular prevention and rehabilitation, Volume 12, Issue 3, 1 June 2005, Pages 193–202, https://doi.org/10.1097/01.hjr.0000166451.38593.de, 15.05.2022
 
 # Rollen / Aufgaben
