@@ -24,7 +24,7 @@ Beim Start der App erwartet die Benutzer\*innen ein Bild eines Teiches. Um den T
 ![stufe_1](https://user-images.githubusercontent.com/43379461/167699652-e6ee7243-77cc-4346-9a61-d0635e7ba060.png)
 _Abb. 1: Teich beim Öffnen der App (Skizze ohne Animationen)_  
 
-Ausdauersport ist ideal, um den Herzmuskel zu trainieren und so den Puls längerfristig dauerhaft zu senken. [1] Daher gibt es in der App einen Sport-Modus, der zum Laufen animieren soll. Die Nutzer\*innen wählen hierfür eines der Tiere aus, welches sich dann zu einer Laufbahn bewegt und für eine vorher definierte Zeit zusammen mit den Nutzer\*innen läuft. Neben Ausdauersport sind auch Entspannungsübungen gut dafür geeignet, den Ruhepuls zu senken [2], welche in der App auch verfügbar sein werden.
+Ausdauersport ist ideal, um den Herzmuskel zu trainieren und so den Puls längerfristig dauerhaft zu senken. [1] Daher gibt es in der App einen Sport-Modus, der zum Laufen animieren soll. Die Nutzer\*innen wählen hierfür eines der Tiere aus, welches sich dann zu einer Laufbahn bewegt und für eine vorher definierte Zeit zusammen mit den Nutzer\*innen läuft. Neben Ausdauersport sind auch Entspannungsübungen gut dafür geeignet, den Ruhepuls zu senken [2], welche auch in der App auch verfügbar sind.
 Zur langfristigen Kontrolle des Pulses gibt es in der App auch die Möglichkeit, sich Statistiken über auswählte Zeiträume anzusehen.
 
 [1] Carter, J.B., Banister, E.W. & Blaber, A.P. Effect of Endurance Exercise on Autonomic Control of Heart Rate. Sports Med 33, 33–46 (2003). https://doi.org/10.2165/00007256-200333010-00003, 15.05.2022
