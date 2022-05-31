@@ -4,7 +4,7 @@
 fertig
 
 ## Idee
-fertig
+fertig fetig
 
 ## Inovation
 TODO: Kurz die inovativen Aspekte der Idee hervorheben.
