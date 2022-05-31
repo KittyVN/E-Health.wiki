@@ -12,6 +12,9 @@ TODO: Kurz die inovativen Aspekte der Idee hervorheben.
 # User Storys
 In den Tabellen dazu muss markiert werden welche abgeschlossen wurden. (Wird nur im Word Dokument gemacht.)
 
+# Game mechanics
+TODO: Genau Beschreibung von Funktion.
+
 # Technologien
 TODO: Ergänzen mit den Technologien für den Live-Puls
 
