@@ -5,4 +5,4 @@ Requirement
 To fully use this app, you need to have a WearOS smartwatch connected to your smartphone. Additionally, you must have BPM-Pond and Google Fit installed on your phone and smartwatch.
 
 Legal disclaimer
-BOM-Pond is no medical product. The application only presents data from other products and so there is no liability for the accuracy and validity of the shown data. If you are not feeling well, you should always consult with a physician.
+BPM-Pond is no medical product. The application only presents data from other products and so there is no liability for the accuracy and validity of the shown data. If you are not feeling well, you should always consult with a physician.
