@@ -32,6 +32,8 @@ TODO: Unterschiede zur Ursprünglichen Idee erklären.
 # Verbesserungen
 TODO: Welche Punkte sind verbesserungs würdig oder was wäre noch wichtig zu ergänzen. Security, Datenschutz, ...
 
+Konzept trotzdem noch allgemein für alle Smart-watches möglich - nur dann geht der Live Puls nicht mehr. Dafür könnte mein im Code noch eine Option einbauen.
+
 # Lessons-Learned
 TODO: Was ist gut gelaufen?
 TODO: was ist weniger gut gelaufen?
