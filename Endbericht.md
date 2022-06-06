@@ -26,6 +26,8 @@ TODO: Beschreibung hinzufügen
 
 Bei der erstmaligen Anmeldung in der App wird der\*die User\*in in Firebase zur Liste aller authentifizierten Nutzer\*innen hinzugefügt. Nur authentifizierte Nutzer\*innen haben Zugriff auf die Firebase-Datenbank. Hierbei bekommen sie auch automatisch eine zufällig generierte und eindeutige User-ID zugewiesen, unter welcher ein neuer Eintrag in der Datenbank mit den Eigenschaften "email", "personName", "sportMode" und "yearOfBirth" angelegt wird. Alle zukünftigen Datenbankzugriffe finden mit der User-ID statt, so kann sichergestellt werden, dass jede\*r Nutzer\*in nur Zugriff auf die eigenen Daten hat.
 
+Bei jedem Start der App bzw. jeder Änderung des Datensatzes werden die Daten aus Firebase in die App geladen. Somit sind die Daten auch auf unterschiedlichen Geräten immer aktuell. Zur Kommunikation mit Firebase wird eine aktive Internetverbindung benötigt, allerdings speichert Firebase abgerufene Daten und Änderungen auch lokal ab und gleicht diese nach Wiederherstellung einer Internetverbindung mit der Datenbank ab, sodass die App im Falle einer Verbindungsunterbrechung normal weiterverwendet werden kann.
+
 # Code Basis
 TODO: Read only Link zu Git Hub
 
