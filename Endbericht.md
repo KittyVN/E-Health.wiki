@@ -22,8 +22,12 @@ TODO: Ergänzen mit den Technologien für den Live-Puls
 TODO: Zeichnung anpassen
 TODO: Beschreibung hinzufügen
 
+Authentification & Firebase
+Bei der Anmeldung der User\*innen in der App
+
 # Code Basis
 TODO: Read only Link zu Git Hub
+
 Unser Projekt ist ganz grundsätzlich in zwei Android Apps aufgetrennt. Unsere Main App und eine Hilfsapp, welche auf der Smartwatch direkt läuft und die Live Pulsdaten an unsere App schickt. Das Github Projekt selbst ist für die Main App und der Unterordner "wearOS" ist für die Hilfsapp. Unter "app/src/main" findet man den eigentlichen Appcode. Der "res" Ordner beinhaltet dabei alle Ressourcen und Layout files der App und die Ordnerstruktur "java/com/tuwien/e_health/" beinhaltet den eigentlichen Kotlin code. Dort sieht man auch die Aufteilung nach den Aktivitäten oder auch Seiten, welche unsere App besitzt. MainActivity is z.B.: der Homescreen der App, StatisticsActivity die Statistikseite, SettingsActivity die Einstellungsseite und SportsGameActivity die Sportspielseite. 
 
 # Änderungen
