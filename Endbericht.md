@@ -24,7 +24,7 @@ TODO: Beschreibung hinzufügen
 
 **Authentification & Speicherung in Firebase**
 
-Bei der erstmaligen Anmeldung in der App wird der\*die User\*in in Firebase zur Liste aller authentifizierten Nutzer\*innen hinzugefügt. Nur authentifizierte Nutzer\*innen haben Zugriff auf die Firebase-Datenbank. Hierbei bekommen sie auch automatisch eine zufällig generierte und eindeutige User ID zugewiesen, unter welcher ein neuer Eintrag in der Datenbank mit den Eigenschaften "email", "personName", "sportMode" und "yearOfBirth" angelegt wird.
+Bei der erstmaligen Anmeldung in der App wird der\*die User\*in in Firebase zur Liste aller authentifizierten Nutzer\*innen hinzugefügt. Nur authentifizierte Nutzer\*innen haben Zugriff auf die Firebase-Datenbank. Hierbei bekommen sie auch automatisch eine zufällig generierte und eindeutige User-ID zugewiesen, unter welcher ein neuer Eintrag in der Datenbank mit den Eigenschaften "email", "personName", "sportMode" und "yearOfBirth" angelegt wird. Alle zukünftigen Datenbankzugriffe finden mit der User-ID statt, so kann sichergestellt werden, dass jede\*r Nutzer\*in nur Zugriff auf die eigenen Daten hat.
 
 # Code Basis
 TODO: Read only Link zu Git Hub
