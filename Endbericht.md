@@ -36,10 +36,26 @@ Unser Projekt ist ganz grundsätzlich in zwei Android Apps aufgetrennt. Unsere M
 # Änderungen
 TODO: Unterschiede zur Ursprünglichen Idee erklären.
 
+es ist eine extra Smartwatch App notwendig. (Nur Wear OS unterstützt)
+Dadurch Anpassung der Technologien
+
 # Verbesserungen
-TODO: Welche Punkte sind verbesserungs würdig oder was wäre noch wichtig zu ergänzen. Security, Datenschutz, ...
+TODO: Welche Punkte sind verbesserungs würdig oder was wäre noch wichtig zu ergänzen. 
+Security
+
+Datenschutz
+
+Smart-App nicht unbedingt nötig
+
+Weiterer Ausbau der Smartwatch App
 
 Konzept trotzdem noch allgemein für alle Smart-watches möglich - nur dann geht der Live Puls nicht mehr. Dafür könnte mein im Code noch eine Option einbauen.
+
+Wenn wirklich marktreif - iOS
+
+Bessere Grafik
+
+Alle anderen Nice-To-Have Stories
 
 # Lessons-Learned
 TODO: Was ist gut gelaufen?
