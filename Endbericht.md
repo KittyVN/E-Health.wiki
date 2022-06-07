@@ -29,7 +29,7 @@ Bei der erstmaligen Anmeldung in der App wird der\*die User\*in in Firebase zur 
 Bei jedem Start der App bzw. jeder Änderung des Datensatzes werden die Daten aus Firebase in die App geladen. Somit sind die Daten auch auf unterschiedlichen Geräten immer aktuell. Zur Kommunikation mit Firebase wird eine aktive Internetverbindung benötigt, allerdings speichert Firebase abgerufene Daten und Änderungen auch lokal ab und gleicht diese nach Wiederherstellung einer Internetverbindung mit der Datenbank ab, sodass die App im Falle einer Verbindungsunterbrechung normal weiterverwendet werden kann.
 
 # Code Basis
-TODO: Git Hub öffentlich - Daniel
+https://github.com/KittyVN/E-Health
 
 Unser Projekt ist ganz grundsätzlich in zwei Android Apps aufgetrennt. Unsere Main App und eine Hilfsapp, welche auf der Smartwatch direkt läuft und die Live Pulsdaten an unsere App schickt. Das Github Projekt selbst ist für die Main App und der Unterordner "wearOS" ist für die Hilfsapp. Unter "app/src/main" findet man den eigentlichen Appcode. Der "res" Ordner beinhaltet dabei alle Ressourcen und Layout files der App und die Ordnerstruktur "java/com/tuwien/e_health/" beinhaltet den eigentlichen Kotlin code. Dort sieht man auch die Aufteilung nach den Aktivitäten oder auch Seiten, welche unsere App besitzt. MainActivity is z.B.: der Homescreen der App, StatisticsActivity die Statistikseite, SettingsActivity die Einstellungsseite und SportsGameActivity die Sportspielseite. 
 
