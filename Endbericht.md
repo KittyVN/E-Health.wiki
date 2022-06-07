@@ -33,13 +33,13 @@ TODO: Git Hub öffentlich - Daniel
 
 Unser Projekt ist ganz grundsätzlich in zwei Android Apps aufgetrennt. Unsere Main App und eine Hilfsapp, welche auf der Smartwatch direkt läuft und die Live Pulsdaten an unsere App schickt. Das Github Projekt selbst ist für die Main App und der Unterordner "wearOS" ist für die Hilfsapp. Unter "app/src/main" findet man den eigentlichen Appcode. Der "res" Ordner beinhaltet dabei alle Ressourcen und Layout files der App und die Ordnerstruktur "java/com/tuwien/e_health/" beinhaltet den eigentlichen Kotlin code. Dort sieht man auch die Aufteilung nach den Aktivitäten oder auch Seiten, welche unsere App besitzt. MainActivity is z.B.: der Homescreen der App, StatisticsActivity die Statistikseite, SettingsActivity die Einstellungsseite und SportsGameActivity die Sportspielseite. 
 
-# Änderungen
+# Änderungen - Ruth
 TODO: Unterschiede zur Ursprünglichen Idee erklären.
 
 es ist eine extra Smartwatch App notwendig. (Nur Wear OS unterstützt)
 Dadurch Anpassung der Technologien
 
-# Verbesserungen
+# Verbesserungen - Ruth
 TODO: Welche Punkte sind verbesserungs würdig oder was wäre noch wichtig zu ergänzen. 
 Security
 
@@ -57,7 +57,7 @@ Bessere Grafik
 
 Alle anderen Nice-To-Have Stories
 
-# Lessons-Learned
+# Lessons-Learned - Ruth
 TODO: Was ist gut gelaufen?
 
 Wir haben alle Basis-Storys geschafft
