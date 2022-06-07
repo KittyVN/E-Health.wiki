@@ -59,5 +59,36 @@ Alle anderen Nice-To-Have Stories
 
 # Lessons-Learned
 TODO: Was ist gut gelaufen?
+
+Wir haben alle Basis-Storys geschafft
+
+Zeitplan wurde meist eingehalten
+
+Gute Kommunikation
+
+Gute Arbeitsaufteilung
+
+
 TODO: was ist weniger gut gelaufen?
+
+wenig Recherche
+
+kein Prototyp
+
+keine Layout festlegung
+
+Doppelgleisigkeiten im Code
+
+Nicht ganz sauberer Code
+
+Nur eine Smartwatch zum Testen
+
 TODO: Was nehmen wir für zukünftige Projekte mit?
+
+Architektur im vorhinein
+
+Farbschema am Anfang festlegen
+
+Weniger pfuschen (besserer Code)
+
+mehr Android-Erfahrung
