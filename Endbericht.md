@@ -87,7 +87,7 @@ TODO: Was nehmen wir für zukünftige Projekte mit?
 
 Architektur im vorhinein
 
-Farbschema am Anfang festlegen
+Farbschema am Anfang festlegen/ Ordnerstruktur
 
 Weniger pfuschen (besserer Code)
 
