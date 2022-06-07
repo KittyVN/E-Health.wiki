@@ -6,7 +6,7 @@ fertig
 ## Idee
 fertig
 
-## Inovation
+## Inovation - Tobi
 TODO: Kurz die inovativen Aspekte der Idee hervorheben.
 
 # User Storys
