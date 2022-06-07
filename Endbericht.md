@@ -18,7 +18,7 @@ TODO: Genau Beschreibung von Funktion.
 # Technologien - Niklas
 TODO: Ergänzen mit den Technologien für den Live-Puls
 
-# Architektur
+# Architektur - Niklas/Ruth
 TODO: Zeichnung anpassen
 TODO: Beschreibung hinzufügen
 
