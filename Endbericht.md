@@ -21,7 +21,7 @@ Zur langfristigen Kontrolle des Pulses gibt es in der App auch die Möglichkeit,
 
 
 ## Inovation - Tobi
-TODO: Kurz die inovativen Aspekte der Idee hervorheben.
+BPM-Ponds innovative Idee ist es, die Herzrate nicht nur zu überprüfen und dem\*der User\*in Feedback
 
 # User Storys
 In den Tabellen dazu muss markiert werden welche abgeschlossen wurden. (Wird nur im Word Dokument gemacht.)
