@@ -31,7 +31,7 @@ TODO: Genau Beschreibung von Funktion.
 
 # Technologien - Niklas
 
-Android 9 / API 28 (Smartwatch App), Android x / API x (Smartwatch App)
+Android 9 / API 28 (Smartwatch App), Android x / API x (Smartwatch App)  
 Die App wird ausschließlich für das Android Betriebssystem geschrieben. Zur Entwicklung verwenden wir Android Studio. 
 
 Kotlin
