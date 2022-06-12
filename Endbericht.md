@@ -27,7 +27,10 @@ BPM-Ponds innovative Idee ist es, die Herzrate nicht nur zu überprüfen und den
 In den Tabellen dazu muss markiert werden welche abgeschlossen wurden. (Wird nur im Word Dokument gemacht.)
 
 # Game mechanics - Niklas
-TODO: Genau Beschreibung von Funktion.
+**BPM Pond**
+Der BPM Pond ist eher eine Art Gamifizierung der Pulswerte, das eigentliche Spiel ist das Sport Spiel im nächsten Punkt. Der BPM Pond passt sich an die Ruhepulswerte der letzten 6 Stunden an. Dafür werden die Pulswerte und die Aktivitäten der letzten 6 Stunden vom Google Fit Server geholt, und alle Pulswerte die in einen Aktivitätbereich fallen weggelassen (wir wollen nur den Ruhepuls). Wir teilen den Ruhepuls in 5 Kategorien ein.
+
+**Sport Spiel**
 
 # Technologien - Niklas
 
