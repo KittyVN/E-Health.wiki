@@ -28,7 +28,7 @@ In den Tabellen dazu muss markiert werden welche abgeschlossen wurden. (Wird nur
 
 # Game mechanics
 **BPM Pond**  
-Der BPM Pond ist eher eine Art Gamifizierung der Pulswerte, das eigentliche Spiel ist das Sport Spiel im nächsten Punkt. Der BPM Pond passt sich an die Ruhepulswerte der letzten 6 Stunden an. Dafür werden die Pulswerte und die Aktivitäten der letzten 6 Stunden vom Google Fit Server geholt, und alle Pulswerte die in einen Aktivitätbereich fallen weggelassen (wir wollen nur den Ruhepuls). Wir teilen den Ruhepuls in 5 Kategorien ein.  
+Der BPM Pond ist eher eine Art Gamifizierung der Pulswerte, das eigentliche Spiel ist das Sport Spiel im nächsten Punkt. Der BPM Pond passt sich an die Ruhepulswerte der letzten 6 Stunden an. Dafür werden die Pulswerte und die Aktivitäten der letzten 6 Stunden vom Google Fit Server geholt und alle Pulswerte die in einen Aktivitätbereich fallen weggelassen (wir wollen nur den Ruhepuls). Wir teilen den Ruhepuls in 5 Kategorien ein.  
 
 ![image](https://user-images.githubusercontent.com/43379461/173254037-fb66b740-c4de-4e62-aa8f-b000502fbe7a.png)
 
