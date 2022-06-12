@@ -33,12 +33,16 @@ TODO: Genau Beschreibung von Funktion.
 
 Android 9 / API 28 (Smartwatch App), Android x / API x (Smartwatch App)
 Die App wird ausschließlich für das Android Betriebssystem geschrieben. Zur Entwicklung verwenden wir Android Studio. 
+
 Kotlin
 Als Programmiersprache ist Kotlin gewählt worden.
+
 Google-Fit-API
 Google-Fit wird zur Kopplung der Smartwatch an die App und zur Speicherung von Pulsdaten und Aktivitätsdaten benutzt. Damit ersparen wir uns eine eigene Integration der Smartwatch in der App und beseitigt das Problem unterschiedlicher Anbindungen von unterschiedlichen Smartwatches, da von Google Fit bereits mehrere Watches unterstützt werden. Ebenfalls befreit uns die Kopplung mit Google Fit von der Umsetzung von Speicherung von Pulsdaten und Aktivitätsdaten, da dies schon Google für uns macht. Unsere App kann mit der Google-Fit-API an den gewünschten Google-Fit Account gekoppelt werden und liest von dort die Daten aus.
+
 Messenger-API
 Da wir nun doch eine eigene Smartwach App benötigen, müssen wir auch die Datenübertragung für das Sportspiel selber regeln. Für die Bluetoothübertragung der Live-Puls Werte wird die Messenger API benutzt.
+
 Firebase
 Für Nice-To-Have Features wird ein weiterer Speicherort benötigt da man in Google Fit nicht einfach beliebig Daten abspeichern kann. Für die Zusatzeinstellungen zur Verfügung zu stellen wird also noch ein andere Speicherort (für Geburtsjahr + Sportlermodus) benötigt. Benutzt wird dafür die Firebase SDK.
 
