@@ -47,7 +47,7 @@ Das Spielprinzip ist also, den Anwender oder die Anwenderin per Animationen, Zei
 
 # Technologien
 
-Android 9 / API 28 (Smartwatch App), Android 11 / API x (Smartwatch App)  
+Android 9 / API 28 (Smartwatch App) und Android 11 / API 30 (Smartwatch App)  
 Die App wird ausschließlich für das Android Betriebssystem geschrieben. Zur Entwicklung verwenden wir Android Studio. 
 
 Kotlin
