@@ -34,9 +34,12 @@ Der BPM Pond ist eher eine Art Gamifizierung der Pulswerte, das eigentliche Spie
 
 Der Puls unter 60 kann entweder gut sein wenn der Sportlermodus aktiviert ist (man macht oft Sport -> Puls niedriger weil Herz stärker), oder unter 60 kann schlecht sein wenn der Sportlermodus nicht aktiviert ist (zu niedrig -> kann Zeichen für Herzproblem sein). Der Bereich von 60-100 ist ein generell akzeptabler Ruhepuls, wir haben ihn nochmal zweigeteilt für einen besseren und schlechteren. Der letzte Zustand vom Ruhepuls über dem maximalen Puls (220-Alter, wenn Alter nicht angegeben dann Standardwert = 180) ist theoretisch ziemlich unrealistisch und wird wahrscheinlich niemals eintreten, der Form halber haben wir ihn dazugegeben. Je besser der Zustand, desto aktiver und glücklicher werden die Tiere (zB. beginnt der Hase herumzuspringen) und die Landschaft wird schöner (zB. Baum mehr Blätter, mehr Sonne, ..), desto schlechter der Zustand, desto mehr beginnen die Tiere nur herumzuliegen und sind verärgert, die Landschaft wird auch entsprechend schlimmer. Mit dem Infobutton rechts unten vom Mainscreen bekommt man den Puls auch als Zahl angezeigt mit einer kurzen Nachricht, wie gut der Wert ist.
 
-
-
 **Sport Spiel**
+
+Das Sportspiel macht nur für stationäre Sportarten Sinn (zB. am Laufband laufen), damit man den Smartphone Bildschirm im Blick behalten kann. Wir haben fürs erste nur ein Spiel mit Laufanimationen gemacht. Zuerst wählt man die Zeit die man laufen will, dann kommt man auf die Spielseite. Jetzt kann nochmal der Startknopf gedrückt werden und das Spiel beginnt. Man sieht die Animation von einem laufenden Hasen, je nachdem wie sehr man sich anstrengt (je nachdem wie hoch die Pulswerte sind), kommt eine andere Animation vom Hasen (zB. Hase schlurft nur dahin bei niedrigen Puls da man anscheinend auch nicht am laufen ist, oder Hase läuft schnell bei hohem Puls, da man sich anscheinend mehr anstrengt). Zusätzlich zu den Animationen bekommt man den Livepuls und die ablaufende Zeit angezeigt. Man bekommt Zeitnachrichten nach 25%, 50%, 75% und 90% der Zeit mit einer kurzen Textnachricht angezeigt (zB. bei 75%: "75% over, Hold on!"). Zusätzlich bekommt man je nach Pulsbereich noch Pulsnachrichten, die sich in regelmäßigen Abständen wiederholen (zB. bei einem Puls unter 100, wo man sich anscheinend nicht besonders anstrengt: "Try harder! Get at least over 100 bpm!"). Die Nachrichten werden immer nur ein paar Sekunden angezeigt.
+Das Spielprinzip ist also, den Anwender oder die Anwenderin per Animationen, Zeit- und Pulsnachrichten zu motivieren, das Herz entsprechend gut zu trainieren. Langfristig würden sich dann auch Verbesserungen beim BPM Pond zeigen.
+
+![image](https://user-images.githubusercontent.com/43379461/173254396-975245ef-cd75-4a4b-8fdf-2d13981df14d.png)
 
 # Technologien - Niklas
 
