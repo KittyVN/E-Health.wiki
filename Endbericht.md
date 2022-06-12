@@ -31,7 +31,7 @@ TODO: Genau Beschreibung von Funktion.
 
 # Technologien - Niklas
 
-Android 9 / API 28 (Smartwatch App), Android x / API x (Smartwatch App)  
+Android 9 / API 28 (Smartwatch App), Android 11 / API x (Smartwatch App)  
 Die App wird ausschließlich für das Android Betriebssystem geschrieben. Zur Entwicklung verwenden wir Android Studio. 
 
 Kotlin
@@ -51,9 +51,6 @@ Anfällige Bilder und benötigte GIFs für die Animationen von der Teichlandscha
 
 # Architektur - Niklas/Ruth
 TODO: Zeichnung anpassen
-TODO: Beschreibung hinzufügen
-
-
 
 **Authentification & Speicherung**
 
@@ -65,7 +62,7 @@ Bei jedem Start der App bzw. jeder Änderung des Datensatzes werden die Daten au
 
 Pulswerte werden grundsätzlich von der Smartwatch and das Smartphone über eine entsprechende (herstellerabhängige) App per Bluetooth geschickt. Diese App synchronisiert dann die Daten in die Google Fit App (zB. alle 5 Minuten), welche sie auf den Google Fit Server ladet. Wenn man Google Fit auch auf der Smartwatch hat, und die Smartwatch eine Internetverbindung hat, können sie theoretisch auch direkt hochgeladen werden. Unsere App lädt jetzt für den Mainscreen und die Statistik Seite die Pulswerte für einen entsprechenden Zeitbereich vom Google Fit Server herunter (Internetverbindung dafür benötigt).
 
-Für das Sportspiel werden keine im Server abgespeicherten Daten benötigt, sondern Live Puls Werte (standardmäßig werden die Pulswerte nur alle 1-10 Minuten in Google Fit geladen). Dafür greifen wir direkt von der Smartwatch per Google Fit Sensor API auf den Herzratensensor zu und übertragen die Daten per Messenger API über Bluetooth auf unsere Smartphone App. Die Werte werden nicht noch extra im Server abgespeichert (Internetverbindung für das Spiel nicht benötigt).
+Für das Sportspiel werden keine im Server abgespeicherten Daten benötigt, sondern Live Puls Werte (standardmäßig werden die Pulswerte nur alle 1-10 Minuten in Google Fit geladen). Dafür greifen wir direkt von der Smartwatch per Google Fit Sensor API auf den Herzratensensor zu und übertragen die Daten per Messenger API über Bluetooth auf unsere Smartphone App. Die Sensor API benötigt auch einen angemeldeten Google Fit Account, also muss man sich auf der Watch auch anmelden (nur in Google, nicht in Firebase). Der Account wird aber nach der ersten Anmeldung zwischengespeichert (wie auf der Smartwatch App), man muss sich also nicht bei jedem Neustart neu anmelden. Die Werte werden auch nicht noch extra im Server abgespeichert (Internetverbindung für das Spiel somit nicht benötigt).
 
 # Code Basis
 https://github.com/KittyVN/E-Health
