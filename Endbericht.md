@@ -30,17 +30,38 @@ In den Tabellen dazu muss markiert werden welche abgeschlossen wurden. (Wird nur
 TODO: Genau Beschreibung von Funktion.
 
 # Technologien - Niklas
-TODO: Ergänzen mit den Technologien für den Live-Puls
+
+Android 9 / API 28 (Smartwatch App), Android x / API x (Smartwatch App)
+Die App wird ausschließlich für das Android Betriebssystem geschrieben. Zur Entwicklung verwenden wir Android Studio. 
+Kotlin
+Als Programmiersprache ist Kotlin gewählt worden.
+Google-Fit-API
+Google-Fit wird zur Kopplung der Smartwatch an die App und zur Speicherung von Pulsdaten und Aktivitätsdaten benutzt. Damit ersparen wir uns eine eigene Integration der Smartwatch in der App und beseitigt das Problem unterschiedlicher Anbindungen von unterschiedlichen Smartwatches, da von Google Fit bereits mehrere Watches unterstützt werden. Ebenfalls befreit uns die Kopplung mit Google Fit von der Umsetzung von Speicherung von Pulsdaten und Aktivitätsdaten, da dies schon Google für uns macht. Unsere App kann mit der Google-Fit-API an den gewünschten Google-Fit Account gekoppelt werden und liest von dort die Daten aus.
+Messenger-API
+Da wir nun doch eine eigene Smartwach App benötigen, müssen wir auch die Datenübertragung für das Sportspiel selber regeln. Für die Bluetoothübertragung der Live-Puls Werte wird die Messenger API benutzt.
+Firebase
+Für Nice-To-Have Features wird ein weiterer Speicherort benötigt da man in Google Fit nicht einfach beliebig Daten abspeichern kann. Für die Zusatzeinstellungen zur Verfügung zu stellen wird also noch ein andere Speicherort (für Geburtsjahr + Sportlermodus) benötigt. Benutzt wird dafür die Firebase SDK.
+
+Photoshop
+Anfällige Bilder und benötigte GIFs für die Animationen von der Teichlandschaft und vom Sportspiel werden selbstständig in Photoshop erstellt.
 
 # Architektur - Niklas/Ruth
 TODO: Zeichnung anpassen
 TODO: Beschreibung hinzufügen
 
-**Authentification & Speicherung in Firebase**
 
-Bei der erstmaligen Anmeldung in der App wird der\*die User\*in in Firebase zur Liste aller authentifizierten Nutzer\*innen hinzugefügt. Nur authentifizierte Nutzer\*innen haben Zugriff auf die Firebase-Datenbank. Hierbei bekommen sie auch automatisch eine zufällig generierte und eindeutige User-ID zugewiesen, unter welcher ein neuer Eintrag in der Datenbank mit den Eigenschaften "email", "personName", "sportMode" und "yearOfBirth" angelegt wird. Alle zukünftigen Datenbankzugriffe finden mit der User-ID statt, so kann sichergestellt werden, dass jede\*r Nutzer\*in nur Zugriff auf die eigenen Daten hat.
+
+**Authentification & Speicherung**
+
+Bei der erstmaligen Anmeldung in der App wird der ausgewählte Google-Fit Account zur Liste aller authentifizierten Accounts in Firebase hinzugefügt. Nur authentifizierte Benutzerinnen und Benutzer haben Zugriff auf die Firebase-Datenbank. Hierbei bekommen sie auch automatisch eine zufällig generierte und eindeutige User-ID zugewiesen, unter welcher ein neuer Eintrag in der Datenbank mit den Eigenschaften "email", "personName", "sportMode" und "yearOfBirth" angelegt wird. Alle zukünftigen Datenbankzugriffe finden mit der User-ID statt, so kann sichergestellt werden, dass alle nur Zugriff auf die eigenen Daten haben. Der Google-Fit Account Zugriff wird zusätzlich über die Google Cloud Platform geregelt, um generell überhaupt die Anmeldung per Google Konto zu ermöglichen. Da sich das Projekt dort in einer "Testphase" befindet, sind momentan nur manuell festgelegte Accounts erlaubt.
 
 Bei jedem Start der App bzw. jeder Änderung des Datensatzes werden die Daten aus Firebase in die App geladen. Somit sind die Daten auch auf unterschiedlichen Geräten immer aktuell. Zur Kommunikation mit Firebase wird eine aktive Internetverbindung benötigt, allerdings speichert Firebase abgerufene Daten und Änderungen auch lokal ab und gleicht diese nach Wiederherstellung einer Internetverbindung mit der Datenbank ab, sodass die App im Falle einer Verbindungsunterbrechung normal weiterverwendet werden kann.
+
+**Pulswerte (Livepuls & Speicherung)**
+
+Pulswerte werden grundsätzlich von der Smartwatch and das Smartphone über eine entsprechende (herstellerabhängige) App per Bluetooth geschickt. Diese App synchronisiert dann die Daten in die Google Fit App (zB. alle 5 Minuten), welche sie auf den Google Fit Server ladet. Wenn man Google Fit auch auf der Smartwatch hat, und die Smartwatch eine Internetverbindung hat, können sie theoretisch auch direkt hochgeladen werden. Unsere App lädt jetzt für den Mainscreen und die Statistik Seite die Pulswerte für einen entsprechenden Zeitbereich vom Google Fit Server herunter (Internetverbindung dafür benötigt).
+
+Für das Sportspiel werden keine im Server abgespeicherten Daten benötigt, sondern Live Puls Werte (standardmäßig werden die Pulswerte nur alle 1-10 Minuten in Google Fit geladen). Dafür greifen wir direkt von der Smartwatch per Google Fit Sensor API auf den Herzratensensor zu und übertragen die Daten per Messenger API über Bluetooth auf unsere Smartphone App. Die Werte werden nicht noch extra im Server abgespeichert (Internetverbindung für das Spiel nicht benötigt).
 
 # Code Basis
 https://github.com/KittyVN/E-Health
