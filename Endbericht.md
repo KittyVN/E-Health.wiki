@@ -27,8 +27,14 @@ BPM-Ponds innovative Idee ist es, die Herzrate nicht nur zu überprüfen und den
 In den Tabellen dazu muss markiert werden welche abgeschlossen wurden. (Wird nur im Word Dokument gemacht.)
 
 # Game mechanics - Niklas
-**BPM Pond**
-Der BPM Pond ist eher eine Art Gamifizierung der Pulswerte, das eigentliche Spiel ist das Sport Spiel im nächsten Punkt. Der BPM Pond passt sich an die Ruhepulswerte der letzten 6 Stunden an. Dafür werden die Pulswerte und die Aktivitäten der letzten 6 Stunden vom Google Fit Server geholt, und alle Pulswerte die in einen Aktivitätbereich fallen weggelassen (wir wollen nur den Ruhepuls). Wir teilen den Ruhepuls in 5 Kategorien ein.
+**BPM Pond**  
+Der BPM Pond ist eher eine Art Gamifizierung der Pulswerte, das eigentliche Spiel ist das Sport Spiel im nächsten Punkt. Der BPM Pond passt sich an die Ruhepulswerte der letzten 6 Stunden an. Dafür werden die Pulswerte und die Aktivitäten der letzten 6 Stunden vom Google Fit Server geholt, und alle Pulswerte die in einen Aktivitätbereich fallen weggelassen (wir wollen nur den Ruhepuls). Wir teilen den Ruhepuls in 5 Kategorien ein.  
+
+![image](https://user-images.githubusercontent.com/43379461/173254037-fb66b740-c4de-4e62-aa8f-b000502fbe7a.png)
+
+Der Puls unter 60 kann entweder gut sein wenn der Sportlermodus aktiviert ist (man macht oft Sport -> Puls niedriger weil Herz stärker), oder unter 60 kann schlecht sein wenn der Sportlermodus nicht aktiviert ist (zu niedrig -> kann Zeichen für Herzproblem sein). Der Bereich von 60-100 ist ein generell akzeptabler Ruhepuls, wir haben ihn nochmal zweigeteilt für einen besseren und schlechteren. Der letzte Zustand vom Ruhepuls über dem maximalen Puls (220-Alter, wenn Alter nicht angegeben dann Standardwert = 180) ist theoretisch ziemlich unrealistisch und wird wahrscheinlich niemals eintreten, der Form halber haben wir ihn dazugegeben. Je besser der Zustand, desto aktiver und glücklicher werden die Tiere (zB. beginnt der Hase herumzuspringen) und die Landschaft wird schöner (zB. Baum mehr Blätter, mehr Sonne, ..), desto schlechter der Zustand, desto mehr beginnen die Tiere nur herumzuliegen und sind verärgert, die Landschaft wird auch entsprechend schlimmer. Mit dem Infobutton rechts unten vom Mainscreen bekommt man den Puls auch als Zahl angezeigt mit einer kurzen Nachricht, wie gut der Wert ist.
+
+
 
 **Sport Spiel**
 
